@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: hello-world-java
+  threads:
+    virtual:
+      enabled: true
+server:
+  port: 8080
